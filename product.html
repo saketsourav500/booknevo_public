@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Booking Platform | BookNevo</title>
+  <meta name="description" content="Explore BookNevo’s planned restaurant booking widget, standalone booking page, dashboard and availability tools.">
+  <link rel="canonical" href="https://booknevo.com/product.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BookNevo">
+  <meta property="og:title" content="Restaurant Booking Platform | BookNevo">
+  <meta property="og:description" content="Explore BookNevo’s planned restaurant booking widget, standalone booking page, dashboard and availability tools.">
+  <meta property="og:url" content="https://booknevo.com/product.html">
+  <meta name="theme-color" content="#111827">
+  
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750&display=swap" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="assets/site.css">
+  
+  <script defer src="assets/site.js"></script>
+  
+</head>
+<body>
+  <a class="button skip" href="#main">Skip to content</a>
+  <div class="announcement">
+    <div class="announcement-inner">
+      <div class="announcement-track">
+        <span class="announcement-message">BookNevo is preparing for launch.</span>
+      </div>
+      <button class="announcement-toggle" type="button" aria-label="Pause announcement animation" data-announcement-toggle>
+        <svg class="pause-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg>
+        <svg class="play-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg>
+      </button>
+    </div>
+  </div>
+  <header class="header"><div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/booknevo-logo.png" width="580" height="150" alt="BookNevo"></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false" data-menu-toggle>
+      <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <a href="product.html" aria-current="page">Product</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="button" href="index.html#coming-soon">Coming Soon</a>
+  </div></header>
+  <main id="main" tabindex="-1">
+    
+<section class="subhero"><div class="wrap section"><span class="eyebrow">Product · In development</span><h1>A direct booking system for restaurants.</h1><p class="lead">We’re building BookNevo so diners can reserve through a restaurant’s own website and staff can manage the service from one place. The platform is currently pre-launch.</p></div></section>
+<section class="wrap section split"><div><div class="section-head"><span class="eyebrow">For restaurant teams</span><h2>See the service ahead</h2><p>The planned dashboard brings booking times, party sizes, guest details and status together. Availability rules will let venues set service hours, booking intervals and maximum party sizes.</p></div><p>Staff will be able to use guest contact details and booking notes to prepare for each reservation.</p></div><figure class="preview">
+  <div class="console">
+    <div class="console-top"><span>BookNevo / Sample Dining Room</span><span>Service overview</span></div>
+    <div class="console-body">
+      <div class="console-title"><h3>Today’s reservations</h3><span>Dinner service</span></div>
+      <div class="metrics">
+        <div class="metric"><strong>3</strong> Reservations</div>
+        <div class="metric"><strong>8</strong> Guests</div>
+        <div class="metric"><strong>1</strong> Pending</div>
+      </div>
+      <table class="reservations" aria-label="Fictional reservations">
+        <thead><tr><th scope="col">Time</th><th scope="col">Guest</th><th scope="col">Party</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><td>6:00 pm</td><td>Sample guest A</td><td>2</td><td><span class="status">Confirmed</span></td></tr>
+          <tr><td>6:30 pm</td><td>Sample guest B</td><td>4</td><td><span class="status">Confirmed</span></td></tr>
+          <tr><td>7:00 pm</td><td>Sample guest C</td><td>2</td><td><span class="status pending">Pending</span></td></tr>
+        </tbody>
+      </table>
+      <div class="capacity"><div><b>6:00 pm availability</b><meter min="0" max="6" value="4" aria-label="Four of six tables open"></meter>4 of 6 tables open</div><div><b>7:00 pm availability</b><meter min="0" max="6" value="2" aria-label="Two of six tables open"></meter>2 of 6 tables open</div></div>
+    </div>
+  </div>
+  <figcaption>Illustrative dashboard preview · Fictional sample data</figcaption>
+</figure></section>
+<section class="tint section"><div class="wrap split"><figure class="preview">
+  <div class="console widget">
+    <h3>Reserve a table</h3><p>Sample Dining Room</p>
+    <div class="widget-grid"><div class="field"><span>Date</span><strong>Fri, 12 Feb</strong></div><div class="field"><span>Party size</span><strong>2 guests</strong></div></div>
+    <strong class="time-label">Available times</strong><div class="times"><span>6:00 pm</span><span class="selected">6:30 pm <span class="sr-only">selected</span></span><span>7:00 pm</span></div>
+    <div class="field"><strong>Guest details</strong><span>Name, email and optional booking notes</span></div>
+  </div>
+  <figcaption>Illustrative preview — reservations are not currently being accepted.</figcaption>
+</figure><div><div class="section-head"><span class="eyebrow">For diners</span><h2>Book through the restaurant</h2><p>The planned widget will let guests choose a date, party size and time, then share the details needed to request a reservation.</p></div><p>A standalone booking page will give venues a link they can share directly. Diner payments are outside the initial product scope.</p></div></div></section>
+<section class="wrap section" id="coming-soon"><div class="launch"><span class="eyebrow">Coming soon</span><h2>Something better for restaurant reservations is on the way.</h2><p>We’re preparing BookNevo for launch. Get in touch if you’d like to learn more about what we’re building.</p><div class="actions"><a class="button" href="mailto:support@booknevo.com">Contact BookNevo</a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-grid"><div><a class="brand" href="./"><img src="assets/booknevo-logo.png" width="580" height="150" alt="BookNevo"></a><p>Direct restaurant reservation software in development for Australia and New Zealand.</p></div><div><h2>Platform</h2><a href="product.html">Product</a><a href="pricing.html">Pricing</a></div><div><h2>Company</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="mailto:support@booknevo.com">support@booknevo.com</a></div><div><h2>Policies</h2><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refunds.html">Refund Policy</a></div></div><p class="wrap copyright">© <span data-year>2026</span> BookNevo. All rights reserved.</p></footer>
+</body>
+</html>
