@@ -25,7 +25,7 @@ The official Tailwind browser CDN is included as requested. Tailwind documents i
 
 ## Owner confirmations before AWS Activate or payment-provider submission
 
-Keep the public owner-review notes and unresolved fields in place until the relevant information is confirmed and the policies are approved.
+The public policies describe the current pre-launch site. Confirm the details below and obtain policy approval before adding them to the public pages or submitting the site for verification.
 
 - **Operator and contact.** Confirm the legal operator name and entity type, registration jurisdiction, and any registration number or address required for publication or the provider application. Confirm the approved public contact details and that `support@booknevo.com` can send and receive enquiries.
 - **Policy dates and terms.** Confirm each policy’s effective date, governing law and dispute jurisdiction. Have qualified counsel review the terms, consumer-rights language and any proposed liability limits. Confirm account eligibility and responsibilities before enabling registration.
